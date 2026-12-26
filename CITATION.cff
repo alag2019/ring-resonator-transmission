@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Analytic ring-resonator calculator"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Akimov"
+        given-names: "Y."
+      - family-names: "Eapen"
+        given-names: "A. A."
+      - family-names: "Zhu"
+        given-names: "S."
+      - family-names: "Ng"
+        given-names: "D. K. T."
+      - family-names: "Li"
+        given-names: "N."
+      - family-names: "Loh"
+        given-names: "W. L."
+      - family-names: "Lee"
+        given-names: "L. T."
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Anthur"
+        given-names: "A. P."
+    title: "Eigenmode decomposition method for full-wave modeling of microring resonators"
+    journal: "Phys. Rev. A"
+    volume: 109
+    start: "043514"
+    year: 2024
+    doi: "10.1103/PhysRevA.109.043514"
+  - type: article
+    authors:
+      - family-names: "Kalashnikov"
+        given-names: "D. A."
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Hu"
+        given-names: "T."
+      - family-names: "Lim"
+        given-names: "N."
+      - family-names: "Leong"
+        given-names: "V."
+      - family-names: "Png"
+        given-names: "C. E."
+      - family-names: "Krivitsky"
+        given-names: "L. A."
+    title: "Tuning of Silicon Nitride Micro-Cavities by Controlled Nanolayer Deposition"
+    journal: "Scientific Reports"
+    volume: 12
+    start: "15074"
+    year: 2022
+    doi: "10.1038/s41598-022-19255-9"

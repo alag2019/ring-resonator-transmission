@@ -1,0 +1,11 @@
+p = ring_parameters(); p.gamma = 0.02; p.loss = 5;
+[Q,~,~,fsr,gc] = ring_q(p,150e-9);
+lam = p.lam0+linspace(-2,2,400001)*fsr; T = ring_transmission(p,lam,150e-9);
+i = find(T(2:end-1) < T(1:end-2) & T(2:end-1) <= T(3:end))+1;
+assert(abs(mean(diff(lam(i)))/fsr-1) < 5e-3,'FSR');
+[~,j] = min(abs(lam(i)-p.lam0)); j = i(j); half = (max(T)+T(j))/2;
+u = j+find(T(j:end) > half,1)-1; l = j-find(T(j:-1:1) > half,1)+1;
+assert(abs(lam(j)/(lam(u)-lam(l))/Q-1) < 2e-2,'loaded Q %g',lam(j)/(lam(u)-lam(l))/Q);
+assert(min(ring_transmission(p,lam,gc)) < 1e-6,'critical coupling');
+q = p; q.gamma = 0; q.loss = 0; assert(max(abs(ring_transmission(q,lam,1e-7)-1)) < 1e-9,'lossless ring is all-pass');
+disp('PASS ring-resonator-transmission');
